@@ -159,7 +159,7 @@ The report includes:
 - video evidence;
 - additional UI, gameplay, navigation, and localization issues.
 
-➡️ **[View QA Test Assignment](./QA_Matvey_Prokhorov_EN.docx)**
+➡️ **[View QA Test Assignment](./QA_Matvey_Prokhorov_EN.pdf)**
 
 > More QA projects and testing artifacts will be added as the portfolio grows.
 
